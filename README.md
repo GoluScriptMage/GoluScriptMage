@@ -1,73 +1,126 @@
-```text
-  ____  ___  _     _   _  //  ____  _______     __
- / ___|/ _ \| |   | | | |    |  _ \| ____\ \   / /
-| |  _| | | | |   | | | |    | | | |  _|  \ \ / / 
-| |_| | |_| | |___| |_| |    | |_| | |___  \ V /  
- \____|\___/|_____|\___/     |____/|_____|  \_/   
-==================================================
-```
-> **Chitranshu (Golu) Dhakad** — Systems & Backend Engineer  
-> *“Most developers treat the runtime, network, and OS as black boxes. I open the box, break it, and rebuild it from scratch.”*  
-> 🌐 [golu.dev](https://golu.dev) • 💼 [LinkedIn](https://www.linkedin.com/in/chitranshu-dhakad-96a1753a1/) • 🐦 [X (@TheWebGolu)](https://twitter.com/TheWebGolu)
+<div align="center">
 
----
+<img src="assets/header.svg" width="900" alt="Chitranshu Dhakad — Systems & Backend Engineer" />
 
-### 🏛️ The Full-Stack Systems Map
+<br />
 
-```text
-┌──────────────┬─────────────────────────────────────────────────────────────┐
-│ LAYER        │ SYSTEM MODULE & IMPLEMENTATION                              │
-├──────────────┼─────────────────────────────────────────────────────────────┤
-│ 5. Tooling   │ sync-cli      ──► AI AST documentation sync (Published/NPM)│
-│ 4. Platform  │ AeroCloud     ──► Multi-tenant PaaS & Linux cgroups runtime │
-│ 3. Streaming │ video-streamer──► Concurrency HLS & GOP-aligned transcoding │
-│ 2. Storage   │ git-lite      ──► Content-addressable storage & Merkle trees│
-│ 1. Network   │ proto-redis   ──► Raw TCP socket server & RESP state machine│
-└──────────────┴─────────────────────────────────────────────────────────────┘
-```
+<a href="#projects"><img src="https://img.shields.io/badge/-projects-070b14?style=for-the-badge&labelColor=070b14&color=070b14&logo=rocket&logoColor=38BDF8" alt="projects" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/-stack-070b14?style=for-the-badge&labelColor=070b14&color=070b14&logo=go&logoColor=38BDF8" alt="stack" /></a>
+<a href="#stats"><img src="https://img.shields.io/badge/-live_stats-070b14?style=for-the-badge&labelColor=070b14&color=070b14&logo=graphql&logoColor=38BDF8" alt="stats" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/-connect-070b14?style=for-the-badge&labelColor=070b14&color=070b14&logo=maildotru&logoColor=38BDF8" alt="connect" /></a>
 
----
+<br /><br />
 
-### 🛠️ The Modules
+<img src="https://komarev.com/ghpvc/?username=GoluScriptMage&label=visitors&color=38BDF8&labelColor=070b14&style=flat-square" alt="visitors" />
+<img src="https://img.shields.io/github/followers/GoluScriptMage?label=followers&style=flat-square&labelColor=070b14&color=38BDF8" alt="followers" />
+<img src="https://img.shields.io/github/stars/GoluScriptMage?affiliations=OWNER&label=stars&style=flat-square&labelColor=070b14&color=38BDF8" alt="stars" />
 
-#### ☁️ `Layer 4` • [AeroCloud](https://github.com/GoluScriptMage/aerocloud) — Self-Hosted PaaS Engine
-*A terminal-first cloud orchestrator executing zero-config container deployments.*
-* **Container Sandboxing:** Hard Linux cgroups runtime enforcement (`512MB RAM` / `1 CPU core`) preventing host memory exhaustion.
-* **Go Port Scanner:** Embedded $O(\log N)$ binary resolving machine-global ports via IPC pipes to eliminate race conditions.
-* **Zero-Trust Auth:** Constant-time XOR token verification (`crypto.timingSafeEqual`) immune to timing side-channel attacks.
+<br />
 
-#### 🗄️ `Layer 1` • [proto-redis](https://github.com/GoluScriptMage/proto-redis) — TCP Key-Value Engine
-*An in-memory database implementing Redis wire specifications over raw TCP sockets.*
-* **RESP Protocol Parser:** Low-level state machine handling TCP packet fragmentation, streaming buffers, and command pipelining.
-* **LRU Memory Eviction:** Hash-map index combined with doubly-linked list for $O(1)$ key eviction under memory pressure.
+<img src="assets/divider.svg" width="900" alt="" />
 
-#### 🎥 `Layer 3` • [video-streamer](https://github.com/GoluScriptMage/video-streamer) — Adaptive HLS Pipeline
-*A high-concurrency video delivery server with on-the-fly stream encryption.*
-* **Deterministic Chunking:** Concurrent FFmpeg child pipelines enforcing GOP-aligned keyframes across multi-bitrate profiles.
-* **In-Memory L2 Cache:** Sub-millisecond segment delivery bypassing filesystem reads.
-
-#### 📦 `Layer 2` • [git-lite](https://github.com/GoluScriptMage/git-lite) — Version Control Core
-*A Git-compatible version control engine written from binary specifications.*
-* **Cryptographic Immutability:** Content-addressable object store (`blobs`, `trees`, `commits`) serializing directory graphs into Merkle trees.
-
-#### ⚡ `Layer 5` • [sync-cli](https://github.com/GoluScriptMage/sync-cli) — Git-Diff Doc Engine `[NPM Package]`
-*Developer tooling published on [NPM](https://www.npmjs.com/package/goluscriptmage-sync-cli) to automate architecture synchronization.*
-* **AST & Diff Parsing:** Intercepts git staging events and AST tree diffs to reconcile codebase changes with active system architecture docs.
-
----
-
-### 🔬 Core Toolchain & Invariants
+</div>
 
 ```text
-Languages      : Go, TypeScript, JavaScript
-Systems & Infra: Linux (cgroups, namespaces), Docker, Raw TCP/IP, Sockets
-Data & State   : SQLite (WAL mode), Redis (RESP), PostgreSQL
-Full-Stack UI  : React, Next.js, TailwindCSS (for developer dashboards & web tools)
-Approach       : Profile before optimizing. Understand memory layouts. Build from first principles.
+~ $ cat about.md
+
+  Chitranshu (Golu) Dhakad — Systems & Backend Engineer.
+  Most developers treat the runtime, network, and OS as black boxes.
+  I open the box, break it, and rebuild it from scratch in Go & TypeScript.
+
+  Focus: PaaS runtimes · raw TCP/RESP servers · HLS streaming · local-first tools.
 ```
 
----
+<br />
 
-### 📬 Connect
-* Open to systems engineering, infrastructure, and high-performance backend roles.
-* Portfolio: **[golu.dev](https://golu.dev)** | GitHub: **[@GoluScriptMage](https://github.com/GoluScriptMage)**
+<div align="center">
+
+<h2 id="projects">~/projects</h2>
+
+<sub>Click any card to open the repository.</sub>
+
+<br /><br />
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/GoluScriptMage/aerocloud"><img src="assets/card-aerocloud.svg" width="430" alt="AeroCloud" /></a><br />
+      <a href="https://github.com/GoluScriptMage/aerocloud"><img src="assets/btn-repo.svg" width="148" alt="View AeroCloud" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/GoluScriptMage/lcr"><img src="assets/card-lcr.svg" width="430" alt="LCR" /></a><br />
+      <a href="https://github.com/GoluScriptMage/lcr"><img src="assets/btn-repo.svg" width="148" alt="View LCR" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/GoluScriptMage/proto-redis"><img src="assets/card-proto-redis.svg" width="430" alt="proto-redis" /></a><br />
+      <a href="https://github.com/GoluScriptMage/proto-redis"><img src="assets/btn-repo.svg" width="148" alt="View proto-redis" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/GoluScriptMage/video-streamer"><img src="assets/card-video-streamer.svg" width="430" alt="video-streamer" /></a><br />
+      <a href="https://github.com/GoluScriptMage/video-streamer"><img src="assets/btn-repo.svg" width="148" alt="View video-streamer" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/GoluScriptMage/crumb"><img src="assets/card-crumb.svg" width="430" alt="crumb" /></a><br />
+      <a href="https://github.com/GoluScriptMage/crumb"><img src="assets/btn-repo.svg" width="148" alt="View crumb" /></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/GoluScriptMage/FocusGuard"><img src="assets/card-focusguard.svg" width="430" alt="FocusGuard" /></a><br />
+      <a href="https://github.com/GoluScriptMage/FocusGuard"><img src="assets/btn-repo.svg" width="148" alt="View FocusGuard" /></a>
+    </td>
+  </tr>
+</table>
+
+<sub>Also on GitHub: <a href="https://github.com/GoluScriptMage/git-lite">git-lite</a> · <a href="https://github.com/GoluScriptMage/sync-cli">sync-cli</a> · <a href="https://github.com/GoluScriptMage/goport-scan">goport-scan</a></sub>
+
+<br />
+
+<img src="assets/divider.svg" width="900" alt="" />
+
+<h2 id="stack">~/stack</h2>
+
+<img src="https://skillicons.dev/icons?i=go,ts,js,linux,docker,sqlite,postgres,redis,nodejs,git,github,bash&theme=dark&perline=12" alt="tech stack" />
+
+<sub>Go &nbsp;|&nbsp; TypeScript &nbsp;|&nbsp; Linux (cgroups, namespaces) &nbsp;|&nbsp; Docker &nbsp;|&nbsp; SQLite WAL &nbsp;|&nbsp; Redis (RESP) &nbsp;|&nbsp; TCP/IP</sub>
+
+<br /><br />
+
+<img src="assets/divider.svg" width="900" alt="" />
+
+<h2 id="stats">~/live-stats</h2>
+
+<br />
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=GoluScriptMage&show_icons=true&hide_border=true&bg_color=070b14&title_color=38BDF8&icon_color=38BDF8&text_color=e2e8f0&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoluScriptMage&layout=compact&hide_border=true&bg_color=070b14&title_color=38BDF8&text_color=e2e8f0&langs_count=6" alt="Top Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=GoluScriptMage&hide_border=true&background=070b14&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&stroke=1e293b" alt="Streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GoluScriptMage&bg_color=070b14&color=38BDF8&line=38BDF8&point=f8fafc&area=true&area_color=1d4ed8&hide_border=true&radius=12" alt="Activity Graph" width="880" />
+
+<br /><br />
+
+<img src="https://raw.githubusercontent.com/GoluScriptMage/GoluScriptMage/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="880" />
+
+<br />
+
+<img src="assets/divider.svg" width="900" alt="" />
+
+<h2 id="connect">~/connect</h2>
+
+<a href="https://golu.dev"><img src="https://img.shields.io/badge/golu.dev-070b14?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/chitranshu-dhakad-96a1753a1/"><img src="https://img.shields.io/badge/LinkedIn-070b14?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="https://twitter.com/TheWebGolu"><img src="https://img.shields.io/badge/@TheWebGolu-070b14?style=for-the-badge&logo=x&logoColor=38BDF8" alt="X" /></a>
+
+<br /><br />
+
+<sub>Profile before optimizing. Understand memory layouts. Build from first principles.</sub>
+
+</div>
