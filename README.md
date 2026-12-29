@@ -38,7 +38,7 @@ Instead of paying for cloud dashboards, I run my own Linux homelab, break Docker
 
 <a href="https://github.com/GoluScriptMage/aerocloud"><img src="assets/card-aerocloud.svg" width="880" alt="AeroCloud — Flagship Self-Hosted PaaS" /></a>
 
-<br /><br />
+<!-- <br /><br /> -->
 
 <table>
   <tr>
