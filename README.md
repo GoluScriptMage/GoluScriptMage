@@ -81,7 +81,9 @@ Instead of paying for cloud dashboards, I run my own Linux homelab, break Docker
   coffee    :: no, just terminal logs and stubbornness
 ```
 
-<img src="https://skillicons.dev/icons?i=go,ts,js,linux,docker,sqlite,postgres,redis,nodejs,git,bash&theme=dark&perline=11" alt="stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,js,linux,docker,sqlite,postgres,redis,nodejs,git,bash&theme=dark&perline=11" alt="stack" />
+</p>
 
 <br /><br />
 
@@ -102,10 +104,24 @@ Instead of paying for cloud dashboards, I run my own Linux homelab, break Docker
 
 <h3 id="connect">05 / Connect</h3>
 
-<p>
-  <a href="https://golu.dev"><img src="https://img.shields.io/badge/web-golu.dev-E1492B?style=flat-square&labelColor=111111" alt="golu.dev" /></a>
-  <a href="https://www.linkedin.com/in/chitranshu-dhakad-96a1753a1/"><img src="https://img.shields.io/badge/linkedin-chitranshu-F2F0EB?style=flat-square&labelColor=111111" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/TheWebGolu"><img src="https://img.shields.io/badge/x-%40TheWebGolu-F2F0EB?style=flat-square&labelColor=111111" alt="X" /></a>
-</p>
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://me.aerohost.tech"><img src="assets/connect-web.svg" width="280" alt="Portfolio — me.aerohost.tech" /></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.linkedin.com/in/chitranshu-dhakad-96a1753a1/"><img src="assets/connect-linkedin.svg" width="280" alt="LinkedIn" /></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://twitter.com/TheWebGolu"><img src="assets/connect-x.svg" width="280" alt="X / @TheWebGolu" /></a>
+    </td>
+  </tr>
+</table>
+
+<br />
 
 <sub>Built with a Linux box, Go, and questionable sleep hours.</sub>
+
+</div>
