@@ -1,17 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="428" height="156" viewBox="0 0 428 156" fill="none">
-  <rect width="428" height="156" rx="6" fill="#080808"/>
-  <rect x="0.5" y="0.5" width="427" height="155" rx="5.5" stroke="#1E1E1E"/>
-  <rect x="0" y="0" width="4" height="156" rx="2" fill="#E1492B"/>
-  <line x1="22" y1="42" x2="404" y2="42" stroke="#151515" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" fill="none">
+  <defs>
+    <pattern id="hg" width="146" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 146 0 L 0 0 0 64" fill="none" stroke="#161616" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="192" rx="6" fill="#080808"/>
+  <rect width="880" height="192" rx="6" fill="url(#hg)"/>
+  <rect x="0.5" y="0.5" width="879" height="191" rx="5.5" stroke="#262626"/>
+  <rect x="0" y="0" width="7" height="192" rx="3" fill="#E1492B"/>
 
-  <text x="22" y="28" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">01</text>
-  <text x="44" y="28" fill="#7D7A74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">PAAS · DOCKER</text>
+  <!-- Top row -->
+  <rect x="38" y="22" width="84" height="20" rx="3" fill="#E1492B"/>
+  <text x="80" y="36" text-anchor="middle" fill="#080808" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.4">FLAGSHIP</text>
+  <text x="136" y="36" fill="#8C8982" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">01  ·  SELF-HOSTED PAAS  ·  CLICK TO EXPLORE</text>
+  <text x="844" y="36" text-anchor="end" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">OPEN REPO -&gt;</text>
 
-  <text x="22" y="74" fill="#F2F0EB" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">AeroCloud</text>
-  <text x="22" y="98" fill="#A6A39C" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Deploy containers, stream logs &amp; route custom domains.</text>
+  <!-- Title -->
+  <text x="38" y="96" fill="#F2F0EB" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">AeroCloud</text>
+  <text x="38" y="124" fill="#B5B2AB" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5">Push code from your terminal. Runs Docker containers on your own Linux box.</text>
 
-  <rect x="22" y="114" width="166" height="26" rx="4" fill="#101010" stroke="#262626"/>
-  <text x="32" y="131" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">$</text>
-  <text x="44" y="131" fill="#DCD9D2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">aerocloud deploy</text>
-  <text x="404" y="131" text-anchor="end" fill="#6E6B65" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2">GO · TS · CGROUPS</text>
+  <!-- Bottom row -->
+  <rect x="38" y="142" width="224" height="30" rx="4" fill="#101010" stroke="#2C2C2C"/>
+  <text x="52" y="161" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">$</text>
+  <text x="68" y="161" fill="#F2F0EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">npm i -g aerocloud</text>
+
+  <text x="844" y="161" text-anchor="end" fill="#8C8982" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">GO + TS + DOCKER  ·  1MS P50 PROXY  ·  O(1) PORT DAEMON</text>
 </svg>
