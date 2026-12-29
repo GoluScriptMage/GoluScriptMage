@@ -1,37 +1,42 @@
 <div align="center">
 
-<img src="assets/header.svg" width="880" alt="Chitranshu Dhakad (Golu)" />
+<img src="assets/header.svg" width="880" alt="Chitranshu Dhakad — Systems & Backend" />
 
 <br /><br />
 
-<a href="#pinned">pinned</a> ·
-<a href="#stack">stack</a> ·
-<a href="#stats">stats</a> ·
-<a href="#links">links</a>
+<img src="https://img.shields.io/badge/Focus-Systems%20%26%20Backend-E1492B?style=flat-square&labelColor=111111" alt="Focus" />
+<img src="https://img.shields.io/badge/Go-%3E%3D1.26-F2F0EB?style=flat-square&labelColor=111111" alt="Go" />
+<img src="https://img.shields.io/badge/TypeScript-Node-F2F0EB?style=flat-square&labelColor=111111" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Lab-Self--Hosted%20Linux-E1492B?style=flat-square&labelColor=111111" alt="Homelab" />
+
+<br /><br />
+
+<a href="#about">01 About</a> &nbsp;·&nbsp;
+<a href="#pinned">02 Pinned</a> &nbsp;·&nbsp;
+<a href="#stack">03 Stack</a> &nbsp;·&nbsp;
+<a href="#stats">04 Stats</a> &nbsp;·&nbsp;
+<a href="#connect">05 Connect</a>
 
 </div>
 
 <br />
 
-```text
-$ whoami
+<h3 id="about">01 / About</h3>
 
-  Golu — 20yo BCA student & late-night systems tinkerer from India.
-  Mostly found staring at terminal logs, breaking my homelab on purpose,
-  solving Codeforces/DSA in Go, and rebuilding tools just to understand
-  what happens under the hood.
-
-  If it has sockets, processes, or a tiny binary that runs fast — I'm in.
-```
+> 20yo BCA student & late-night builder from India. I learn by opening black boxes — Docker runtimes, raw TCP sockets, HLS pipelines, Git internals — breaking them on my Linux homelab, and rebuilding simpler versions from scratch.
+>
+> Currently grinding **Go**, **Codeforces/DSA**, and backend infrastructure. If it compiles to a tiny binary and doesn't waste RAM, I probably like it.
 
 <br />
 
-<h3 id="pinned">pinned</h3>
+<img src="assets/divider.svg" width="880" alt="" />
+
+<h3 id="pinned">02 / Pinned</h3>
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/GoluScriptMage/aerocloud"><img src="assets/card-aerocloud.svg" width="428" alt="aerocloud" /></a>
+      <a href="https://github.com/GoluScriptMage/aerocloud"><img src="assets/card-aerocloud.svg" width="428" alt="AeroCloud" /></a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/GoluScriptMage/proto-redis"><img src="assets/card-proto-redis.svg" width="428" alt="proto-redis" /></a>
@@ -59,7 +64,7 @@ $ whoami
 
 <img src="assets/divider.svg" width="880" alt="" />
 
-<h3 id="stack">stack</h3>
+<h3 id="stack">03 / Stack</h3>
 
 <img src="https://skillicons.dev/icons?i=go,ts,js,linux,docker,sqlite,postgres,redis,nodejs,git,bash&theme=dark&perline=11" alt="stack" />
 
@@ -67,25 +72,25 @@ $ whoami
 
 <img src="assets/divider.svg" width="880" alt="" />
 
-<h3 id="stats">stats</h3>
+<h3 id="stats">04 / Stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GoluScriptMage&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=8b949e&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoluScriptMage&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GoluScriptMage&show_icons=true&hide_border=true&bg_color=080808&title_color=F2F0EB&icon_color=E1492B&text_color=B5B2AB&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoluScriptMage&layout=compact&hide_border=true&bg_color=080808&title_color=F2F0EB&text_color=B5B2AB&langs_count=6" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GoluScriptMage&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=e6edf3&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=21262d" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=GoluScriptMage&hide_border=true&background=080808&ring=E1492B&fire=E1492B&currStreakLabel=F2F0EB&sideLabels=B5B2AB&currStreakNum=F2F0EB&sideNums=F2F0EB&dates=6E6B65&stroke=1C1C1C" alt="Streak" />
 </p>
 
 <img src="assets/divider.svg" width="880" alt="" />
 
-<h3 id="links">links</h3>
+<h3 id="connect">05 / Connect</h3>
 
 <p>
-  <a href="https://golu.dev">golu.dev</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/chitranshu-dhakad-96a1753a1/">linkedin</a> &nbsp;·&nbsp;
-  <a href="https://twitter.com/TheWebGolu">x / @TheWebGolu</a>
+  <a href="https://golu.dev"><img src="https://img.shields.io/badge/web-golu.dev-E1492B?style=flat-square&labelColor=111111" alt="golu.dev" /></a>
+  <a href="https://www.linkedin.com/in/chitranshu-dhakad-96a1753a1/"><img src="https://img.shields.io/badge/linkedin-chitranshu-F2F0EB?style=flat-square&labelColor=111111" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/TheWebGolu"><img src="https://img.shields.io/badge/x-%40TheWebGolu-F2F0EB?style=flat-square&labelColor=111111" alt="X" /></a>
 </p>
 
-<sub>currently building in public, running my own Linux homelab, and probably rewriting something that already worked fine.</sub>
+<sub>Probably rewriting something that already worked fine.</sub>

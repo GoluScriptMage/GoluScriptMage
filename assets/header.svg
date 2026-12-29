@@ -1,8 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" fill="none">
-  <rect x="0.5" y="0.5" width="879" height="167" rx="10" fill="#0d1117" stroke="#21262d"/>
-  <text x="36" y="42" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">~/goluscriptmage</text>
-  <text x="844" y="42" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">go · typescript · linux</text>
-  <line x1="36" y1="56" x2="844" y2="56" stroke="#21262d" stroke-width="1"/>
-  <text x="36" y="102" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.4">Chitranshu Dhakad</text>
-  <text x="36" y="132" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">aka Golu — backend &amp; systems tinkerer building stuff from scratch to see how it breaks.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" fill="none">
+  <defs>
+    <pattern id="ag" width="146" height="72" patternUnits="userSpaceOnUse">
+      <path d="M 146 0 L 0 0 0 72" fill="none" stroke="#181818" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="218" rx="6" fill="#080808"/>
+  <rect width="880" height="218" rx="6" fill="url(#ag)"/>
+  <rect x="0.5" y="0.5" width="879" height="217" rx="5.5" stroke="#1C1C1C"/>
+  <!-- Signal-red left vertical bar (AeroCloud signature) -->
+  <rect x="0" y="0" width="7" height="218" rx="3" fill="#E1492B"/>
+
+  <!-- Eyebrow -->
+  <text x="42" y="42" fill="#8C8982" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.2">SYSTEMS &amp; BACKEND  ·  GOLUSCRIPTMAGE</text>
+
+  <!-- Big editorial display name -->
+  <text x="42" y="106" fill="#F2F0EB" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Chitranshu Dhakad</text>
+
+  <!-- Crisp 1-liner -->
+  <text x="42" y="138" fill="#B5B2AB" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5">aka Golu — breaks Linux boxes, reads wire specs, and rebuilds tools from scratch.</text>
+
+  <!-- Bottom terminal pill -->
+  <rect x="42" y="164" width="236" height="32" rx="4" fill="#101010" stroke="#262626"/>
+  <text x="58" y="184" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+  <text x="74" y="184" fill="#E8E6E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">ssh golu@homelab</text>
+
+  <!-- Bottom-right monospace spec -->
+  <text x="844" y="184" text-anchor="end" fill="#7D7A74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">GO  ·  TYPESCRIPT  ·  DOCKER</text>
 </svg>

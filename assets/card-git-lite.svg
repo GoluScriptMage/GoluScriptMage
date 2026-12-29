@@ -1,8 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="428" height="142" viewBox="0 0 428 142" fill="none">
-  <rect x="0.5" y="0.5" width="427" height="141" rx="8" fill="#0d1117" stroke="#21262d"/>
-  <text x="22" y="36" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600">git-lite</text>
-  <text x="22" y="68" fill="#c9d1d9" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13">Tiny Git-compatible version control core.</text>
-  <text x="22" y="88" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12">Blobs, trees, commits &amp; Merkle hashing.</text>
-  <circle cx="26" cy="117" r="4" fill="#3178c6"/>
-  <text x="37" y="121" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TypeScript · VCS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="156" viewBox="0 0 428 156" fill="none">
+  <rect width="428" height="156" rx="6" fill="#080808"/>
+  <rect x="0.5" y="0.5" width="427" height="155" rx="5.5" stroke="#1E1E1E"/>
+  <rect x="0" y="0" width="4" height="156" rx="2" fill="#E1492B"/>
+  <line x1="22" y1="42" x2="404" y2="42" stroke="#151515" stroke-width="1"/>
+
+  <text x="22" y="28" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">04</text>
+  <text x="44" y="28" fill="#7D7A74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">INTERNALS · VCS</text>
+
+  <text x="22" y="74" fill="#F2F0EB" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">git-lite</text>
+  <text x="22" y="98" fill="#A6A39C" font-family="ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Content-addressable SHA-1 blobs, Merkle trees &amp; commits.</text>
+
+  <rect x="22" y="114" width="166" height="26" rx="4" fill="#101010" stroke="#262626"/>
+  <text x="32" y="131" fill="#E1492B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">$</text>
+  <text x="44" y="131" fill="#DCD9D2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">git-lite commit</text>
+  <text x="404" y="131" text-anchor="end" fill="#6E6B65" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2">SHA-1 · ZLIB · TS</text>
 </svg>
